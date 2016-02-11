@@ -12,7 +12,7 @@
 
 ## Setup Logging
 
-- ***create_set_OutDir***
+5. ***create_set_OutDir***
 	- # Defines and creates the Output / Reports directory, with a timestamped subfolder where you can backup manually.
 - ***setup_logging_markdown***
 	 - # setup_logging file, path and modification date
@@ -21,7 +21,7 @@
 
 ## Write into your markdown log file
 
-- ***log_settings_MarkDown***
+8. ***log_settings_MarkDown***
 	 - # log your parameter settings into a tabular format
 - ***llprint***
 	 - # log to markdown file and print to screen
