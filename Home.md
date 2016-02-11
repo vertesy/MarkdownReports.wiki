@@ -12,7 +12,7 @@
 
 ## Setup Logging
 
-5. ***create_set_OutDir***
+1. ***create_set_OutDir***
 	- # Defines and creates the Output / Reports directory, with a timestamped subfolder where you can backup manually.
 - ***setup_logging_markdown***
 	 - # setup_logging file, path and modification date
@@ -21,7 +21,7 @@
 
 ## Write into your markdown log file
 
-8. ***log_settings_MarkDown***
+1. ***log_settings_MarkDown***
 	 - # log your parameter settings into a tabular format
 - ***llprint***
 	 - # log to markdown file and print to screen
@@ -36,12 +36,13 @@
 
 ## Write out pretty tables to your markdown file
 
-- ***MarkDown_Table_writer_DF_RowColNames***
+1. ***MarkDown_Table_writer_DF_RowColNames***
 - ***MarkDown_Table_writer_NamedVector***
 
 ## Generate and save plots into pdf and insert a diplay-link into your markdown file
+*All of them are based on the rfunction with the same name (without w prefix)*
 
-- ***wplot***
+1. ***wplot***
 - ***whist***
 - ***wbarplot***
 - ***wboxplot***
