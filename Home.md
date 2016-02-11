@@ -48,3 +48,4 @@
 - ***wboxplot***
 - ***wpie***
 - ***wplot_save_this***
+	 - # This in a specific function:  It saves the plot you created from the active device (in a pdf, with a link in the report if specified -  as for all the above plotting functions).
