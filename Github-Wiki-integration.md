@@ -1,12 +1,16 @@
 ## Github Wiki integration
 
 
-#### 1. Create a wiki of your project repo on Github.
-#### 2. Clone the wiki to your local computer. Create the **Reports** folder in the wiki's repo.
-#### 3. Create png versions of the .pdf images.
+
+
+1. Create a wiki of your project repo on Github.  It is separate from your code repo.
+- Clone the wiki to your local computer. Create the **Reports** folder in the wiki's repo. 
+- Create your report and revise it once more to check if it is understandable for others, axes labels, legends are correct, etc...
+- Convert all pdf files into .png (GitHub cannot display .pdf at the moment).
 
  	- You need to create .png versions of .pdf images - (a current limitation of GitHub). See a [how-to for OS X.](https://stackoverflow.com/questions/28657992/automator-apple-script-to-convert-jpeg-image)
 
-#### 4. Copy the report file with the .png images to the backup subdirectory created by the MarkdownReports package.
-#### 5. Remove the timestamp from the directory's name & copy it to the **Reports** folder in the wiki's repo.
-#### 6. Commit your changes & check the results online!
+- Copy the report (.md) file with the .png images to the backup subdirectory created by the MarkdownReports package.
+- Remove the timestamp from the directory's name & copy the folder to the **Reports** folder in the wiki's local repository. 
+- Commit your changes & check the results online!
+
