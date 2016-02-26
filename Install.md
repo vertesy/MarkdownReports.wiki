@@ -1,14 +1,17 @@
-# How to install?
+## How to install?
 
-`UNDER CONSTRUCTION`
 
-Install from github
+### 1. Install from GitHub
 
-```
-install.packages("devtools")		# You might need the latest version
-require("devtools") 
-install_github(MarkdownLogger) 		# 
+Install directly from **GitHub** via **devtools** with one R command:
 
-```
+    devtools::install_github(repo = "vertesy/MarkdownReports/MarkdownReports")
+    
+...then simply load the package:
 
-[install_github](http://www.rdocumentation.org/packages/devtools/functions/install_github)
+    require("MarkdownReports")
+
+### 2. Source the code from the web
+(Function helps will not work)
+
+source("https://raw.githubusercontent.com/vertesy/MarkdownReports/master/MarkdownReports/R/MarkdownReports.R")
