@@ -14,4 +14,4 @@ Install directly from **GitHub** via **devtools** with one R command:
 ### 2. Source the code from the web
 (Function helps will not work)
 
-source("https://raw.githubusercontent.com/vertesy/MarkdownReports/master/MarkdownReports/R/MarkdownReports.R")
+      source("https://raw.githubusercontent.com/vertesy/MarkdownReports/master/MarkdownReports/R/MarkdownReports.R")
