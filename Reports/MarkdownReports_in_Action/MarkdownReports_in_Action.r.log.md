@@ -7,7 +7,7 @@ _I will show an (imaginary) example workflow on complitely made up data._
 
 ![](SnowflakeSizes_Reykjavik.barplot.pdf)
 
-![](Reports/Reports/SnowflakeSizes_Reykjavik.barplot.png)
+![](Reports/SnowflakeSizes_Reykjavik.barplot.png)
 
 The code:
 
@@ -19,7 +19,7 @@ The code:
 
 ![](Measurement_Bias.barplot.pdf)
 
-![](Reports/Reports/Measurement_Bias.barplot.png)
+![](Reports/Measurement_Bias.barplot.png)
 
  76.9 %  or  10  of  13  entries in  Measurement_Bias  fall below a threshold value of:  10
 
@@ -33,7 +33,7 @@ The code:
 
 ![](SnowflakeSizes.stripchart.pdf)
 
-![](Reports/Reports/SnowflakeSizes.stripchart.png)
+![](Reports/SnowflakeSizes.stripchart.png)
 
 The code:
 
@@ -45,7 +45,7 @@ The code:
 
 ![](SnowflakeSizes_colored_by_temp.stripchart.pdf)
 
-![](Reports/Reports/SnowflakeSizes_colored_by_temp.stripchart.png)
+![](Reports/SnowflakeSizes_colored_by_temp.stripchart.png)
 
 The code:
 
@@ -61,7 +61,7 @@ The code:
 
 ![](Mean_Snowflake_Size_and_Temp.plot.pdf)
 
-![](Reports/Reports/Mean_Snowflake_Size_and_Temp.plot.png)
+![](Reports/Mean_Snowflake_Size_and_Temp.plot.png)
 
 The code:
 
