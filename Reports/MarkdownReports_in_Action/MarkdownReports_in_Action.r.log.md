@@ -1,8 +1,9 @@
-#  MarkdownReports_in_Action.r Report
 		Modified: 09/03/2016 | 13:08 | by: MarkdownReports_in_Action.r
 
 _I will show an (imaginary) example workflow on complitely made up data._
 
+
+<br><br><br>
 ### Hey Snowflake collector, welcome back from Reykjavik! How big are the snowflakes over there?
 
 ![](SnowflakeSizes_Reykjavik.barplot.pdf)
