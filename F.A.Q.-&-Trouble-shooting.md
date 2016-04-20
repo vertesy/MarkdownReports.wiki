@@ -4,6 +4,36 @@
 ## If you encounter an error please report it in the [**issues section**](https://github.com/vertesy/MarkdownReports/issues/new).
 
 
+## F.A.Q.
+
+### 1. What is the difference between [R Markdown](http://rmarkdown.rstudio.com/) (of Rstudio) and [MarkdownReports](https://vertesy.github.io/MarkdownReports)? 
+
+| *Feature* | R Markdown | MarkdownReports |
+| --- | --- | --- | --- | 
+| Code and Report | **Together**: Almost full markdown syntax in the R source code, and R code in the final report. | **Separate**: A report with text and figures only (code can be included) and the R source code with minimal to no markdown *syntax*. |
+| Emphasis / Aim | **Explaining a workflow** step by step | Easy scientific **presentation of the results ** of your analysis. |
+| Output | "Knit" to html or pdf file, etc. | a markdown file, figures saved as vector graphic (.pdf) | 
+
+
+### 2. How should I name axes, titles etc of plots?
+
+By naming the variable. 
+
+ - The **name of the variable** is used as the Title of the plot and as the name of the file.
+ - **Dimension names** (names, row names, column names) are used to label axes.
+
+```
+Cherry_size_vs_sugar_contnent_in_2015 = cbind (
+		"Size [cm]" = c(1,2,1,2,2,2,3,1),
+		"Sugar Content [% dry weight]" = c(3,5,7,6,2,3,9,4) )
+)
+
+wplot(Cherry_size_vs_sugar_contnent_in_2015)
+
+``` 
+
+
+
 ## Trouble shooting
 
 If you encounter an error that a function is missing, it might be a missing dependency on CodeAndRoll. Try to:
