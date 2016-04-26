@@ -13,7 +13,7 @@
 | Code and Report | **Together**: Almost full markdown syntax in the R source code, and R code in the final report. (E.g. tables have extensive syntax) | **Separate**: A report with text and figures only (code can be included) and the R source code with minimal to no markdown *syntax*. |
 | Emphasis / Aim | **Explaining a workflow** step by step | Easy, scientific **presentation of the results** of your analysis. |
 | Output | "Knit" (export) to a single html or pdf file, etc. | A markdown file, with figures (.pdf) displayed in-line. Can be further exported to html or pdf. | 
-| Figures | By generic R plotting functions. | Quick generation of correctly labeled plots. Easy display of filtering by threshold, 1D or 2D error-bars, etc. Saved as saved as **vector graphic** can use it in any presentation. | 
+| Figures | By generic R plotting functions. | Quick generation of correctly labeled plots. **Convenience features**, e.g.: easy display of filtering by thresholds, 1D or 2D error-bars, etc. Saved as saved as **vector graphic** can use it in any presentation. | 
 
 ### 2. How should I name axes, titles etc of plots?
 
