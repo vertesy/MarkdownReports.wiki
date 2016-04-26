@@ -10,9 +10,9 @@
 
 | *Feature* | R Markdown | MarkdownReports |
 | --- | --- | --- | --- | 
-| Code and Report | **Together**: Almost full markdown syntax in the R source code, and R code in the final report. | **Separate**: A report with text and figures only (code can be included) and the R source code with minimal to no markdown *syntax*. |
-| Emphasis / Aim | **Explaining a workflow** step by step | Easy scientific **presentation of the results ** of your analysis. |
-| Output | "Knit" to html or pdf file, etc. | a markdown file, figures saved as vector graphic (.pdf) | 
+| Code and Report | **Together**: Almost full markdown syntax in the R source code, and R code in the final report. (E.g. tables have extensive syntax) | **Separate**: A report with text and figures only (code can be included) and the R source code with minimal to no markdown *syntax*. |
+| Emphasis / Aim | **Explaining a workflow** step by step | Easy, scientific **presentation of the results** of your analysis. |
+| Output | "Knit" to html or pdf file, etc. | A markdown file, figures saved as vector graphic (.pdf). Can be further exported to html or pdf. | 
 
 
 ### 2. How should I name axes, titles etc of plots?
