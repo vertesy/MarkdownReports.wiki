@@ -33,7 +33,21 @@ wplot(Cherry_size_vs_sugar_contnent_in_2015)
 ``` 
 
 
+### 3. How to preview .md files in finder?
 
+> There’s an easy fix [...] in form of Phil Toland’s [QLMarkdown](https://github.com/toland/qlmarkdown/). Installing it is easy:
+
+1. Download the latest release by clicking [here](https://github.com/downloads/toland/qlmarkdown/QLMarkdown-1.2.1.zip).
+- Extract it somewhere temporarily and copy the QLMarkdown.qlgenerator file into ~/Library/QuickLook (you may need to create this directory).
+- Relaunch Finder by alt+right-clicking on the icon in the dock and selecting the option at the bottom.
+
+
+[Quoted from moss.io](http://moss.io/blog/support-for-markdown-in-osx-quicklook/)
+
+
+
+<br><br><br><br><br>
+ ------
 ## Trouble shooting
 
 If you encounter an error that a function is missing, it might be a missing dependency on CodeAndRoll. Try to:
