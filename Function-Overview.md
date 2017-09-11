@@ -1,4 +1,4 @@
-## Function Overview
+
 You find the list of 54 functions of this library below.
 For details, please use the `help()` function, or browse the [source code](). 
 
