@@ -9,5 +9,5 @@
 
 3. ## Use colors defined for each data point
 - Almost all plotting functions can label each data point separately (which was not the case)
-- Matching colors and legends are easy to generate by `` and `wlegend()`
+- Matching colors and legends are easy to generate by `wcolorize()` and `wlegend()`
 - Define the color by an object of the same dimension as your plotted variable - the most intuitive way to color each data point individually.
