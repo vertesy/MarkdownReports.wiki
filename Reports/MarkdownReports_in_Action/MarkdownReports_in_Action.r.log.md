@@ -2,6 +2,7 @@
 
 _I will show an (imaginary) example workflow on complitely made up data._
 
+**See the [MarkdownReports_in_Action.manual.r](https://github.com/vertesy/MarkdownReports/blob/83bd17a64c639163fd87308f0c0b66abcb95c041/Examples/MarkdownReports_in_Action.manual.r) for the code generating this report.**
 
 <br><br><br>
 ### Hey Snowflake collector, welcome back from Reykjavik! How big are the snowflakes over there?
