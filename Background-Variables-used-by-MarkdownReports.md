@@ -23,7 +23,7 @@ These variables are assigned to the *global environment*  either
 | b.save.wplots        | Used by plotting functions. If TRUE, plots will be saved to a .pdf file. | setup_MarkdownReports() | T                 |
 | b.defSize            | Default width of plot except in  pdfA4plot_on(). | setup_MarkdownReports() | 7 (inches)        |
 | b.defSize.fullpage   | Default width of plot in pdfA4plot_on(). | setup_MarkdownReports() | 8.27 (inches, A4) |
-|                      |                                          |                         |                   |
+| b.Subdirname         | A flag that sets the markdown image link correctly when working inside a SubDir. Used by: ww.MarkDown_Img_Logger_PDF_and_PNG() | create_set_SubDir()     |                   |
 | ProjectDir           | The global working directory for your project. Every script will have a subfolder in here. By default its your default working directory of R. Check it by getwd(). | Has to be set manually  |                   |
 
 
