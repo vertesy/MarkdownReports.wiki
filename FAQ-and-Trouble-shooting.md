@@ -66,12 +66,26 @@ wplot(DATA, panel.first=grid(nx=0, ny=NULL))
 
 
 
+### 5. Linking plots to the markdown file
+
+You can link the plots created to the markdown file by:
+
+- Set the argument `b.mdlink = TRUE` in `setup_MarkdownReports()` (DEFAULT, every plot is linked)
+- If you set  `b.mdlink = FALSE` , you can still set `mdlink = TRUE` for individual plot inside each plotting function.
+- NOTE: `wplot_save_this()` is an exception, that it has  `mdlink = FALSE` by default. The reason why it does not insert a link by default, is because it is most often called after another wplot* function, which has already inserted a link.
+
+
+
+Simply pass the `..., panel.first=grid()` argument to wplot:
+
 
 
 
 
 <br><br><br><br><br>
- ------
+
+------
+
 ## Trouble shooting
 
 If you encounter an error that a function is missing, it might be a missing dependency on CodeAndRoll. Try to:

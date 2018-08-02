@@ -1,6 +1,7 @@
+## You find the list of 54 functions of this library below.
 
-You find the list of 54 functions of this library below.
-For details, please use the `help()` function, or browse the [source code](). 
+For details, please use the `help()` function, or browse the source code. 
+Updated for version 2.9.5.
 
 
 
